@@ -1,0 +1,38 @@
+{
+  "name": "soundcast",
+  "version": "1.1.0",
+  "description": "무대용 사운드 큐 플레이어 — 페이드 인/아웃 기반 음향 재생",
+  "author": "yujaegyun",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win --x64",
+    "build:mac": "electron-builder --mac"
+  },
+  "build": {
+    "appId": "com.soundcast.app",
+    "productName": "SoundCast",
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer.js",
+      "index.html",
+      "style.css"
+    ],
+    "extraResources": [
+      { "from": "sounds", "to": "sounds" }
+    ],
+    "win": {
+      "target": ["nsis", "portable"]
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "deleteAppDataOnUninstall": false
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  }
+}

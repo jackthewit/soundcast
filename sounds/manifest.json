@@ -1,0 +1,44 @@
+{
+  "bundled": [
+    { "file": "ceremony_opening_fanfare.mp3", "category": "의전·격식", "name": "개회 팡파레", "memo": "개회 선언 직후", "defaults": { "fadeIn": 0.1, "fadeOut": 0.5 } },
+    { "file": "ceremony_closing_fanfare.mp3", "category": "의전·격식", "name": "폐회 팡파레", "memo": "폐회 선언 직후", "defaults": { "fadeIn": 0.1, "fadeOut": 0.5 } },
+    { "file": "ceremony_entrance_march.mp3", "category": "의전·격식", "name": "격식 입장 행진곡", "memo": "내빈 입장", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "ceremony_waiting_bgm.mp3", "category": "의전·격식", "name": "식전 대기 음악", "memo": "행사 시작 전 반복 재생", "defaults": { "fadeIn": 0.5, "fadeOut": 1.0, "loop": true } },
+    { "file": "ceremony_vip_entrance.mp3", "category": "의전·격식", "name": "VIP 입장", "memo": "주요 내빈(시장님 등) 입장 시", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "award_drumroll.mp3", "category": "시상식", "name": "드럼롤", "memo": "수상자 발표 직전", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+    { "file": "award_fanfare.mp3", "category": "시상식", "name": "시상 팡파레", "memo": "수상자 호명 순간", "defaults": { "fadeIn": 0.1, "fadeOut": 0.5 } },
+    { "file": "award_stage_walk.mp3", "category": "시상식", "name": "수상자 무대 이동", "memo": "수상자가 무대로 걸어 나올 때", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "tech_opening.mp3", "category": "해커톤·테크", "name": "테크 오프닝", "memo": "해커톤·IT 행사 개막", "defaults": { "fadeIn": 0.3, "fadeOut": 0.5 } },
+    { "file": "tech_countdown.mp3", "category": "해커톤·테크", "name": "카운트다운", "memo": "시작·마감 10초 전", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+    { "file": "tech_waiting_loop.mp3", "category": "해커톤·테크", "name": "작업 대기 루프", "memo": "작업 시간 배경음, 반복 재생", "defaults": { "fadeIn": 0.5, "fadeOut": 1.0, "loop": true } },
+    { "file": "academic_entrance.mp3", "category": "학술대회", "name": "차분한 입장 음악", "memo": "학술대회·세미나 입장", "defaults": { "fadeIn": 0.5, "fadeOut": 1.0 } },
+    { "file": "fun_upbeat_bgm.mp3", "category": "재미·유쾌", "name": "유쾌한 배경음악", "memo": "가벼운 분위기 행사", "defaults": { "fadeIn": 0.3, "fadeOut": 0.5 } },
+    { "file": "fun_comic_stinger.mp3", "category": "재미·유쾌", "name": "코믹 등장", "memo": "재미있는 등장 효과", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+    { "file": "closing_farewell.mp3", "category": "폐회·마무리", "name": "감동 마무리", "memo": "행사 마무리·단체사진", "defaults": { "fadeIn": 0.5, "fadeOut": 1.5 } },
+    { "file": "fashion_runway_house.mp3", "category": "패션쇼", "name": "런웨이 딥하우스 (122bpm)", "memo": "워킹 — 세련·몽환", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "fashion_runway_techno.mp3", "category": "패션쇼", "name": "런웨이 테크노 (128bpm)", "memo": "워킹 — 강렬·미래적", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "fashion_runway_glam.mp3", "category": "패션쇼", "name": "런웨이 글램 피날레 (120bpm)", "memo": "피날레 워킹 — 화려", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } }
+  ],
+  "official": {
+    "source": "행정안전부 국가상징(국민의례) 누리집",
+    "page": "https://www.mois.go.kr/frt/sub/a06/b08/nationalIcon_7/screen.do",
+    "notice": "행정안전부 제공, 연주: KBS교향악단·KBS국악관현악단. 저작권은 한국방송공사(KBS)에 있으며 국민의례 등 비영리 공익 목적으로만 사용해야 합니다. 이 때문에 앱에는 포함되어 있지 않고, 버튼을 누르면 행안부 누리집에서 내 컴퓨터로 직접 내려받아 등록합니다.",
+    "base": "https://www.mois.go.kr",
+    "items": [
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010853&fileSn=0", "file": "official_orch_01_salute.mp3", "group": "교향악 (KBS교향악단)", "name": "국기에 대한 경례 (맹세문 없음)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010854&fileSn=0", "file": "official_orch_02_salute_man.mp3", "group": "교향악 (KBS교향악단)", "name": "국기에 대한 경례 (맹세문 성인남자)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010855&fileSn=0", "file": "official_orch_03_salute_woman.mp3", "group": "교향악 (KBS교향악단)", "name": "국기에 대한 경례 (맹세문 성인여자)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010859&fileSn=0", "file": "official_orch_07_salute_anthem.mp3", "group": "교향악 (KBS교향악단)", "name": "국기에 대한 경례 (무전주 애국가·약식)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010774&fileSn=0", "file": "official_orch_09_anthem_1.mp3", "group": "교향악 (KBS교향악단)", "name": "애국가 제창 (1절)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010775&fileSn=0", "file": "official_orch_08_anthem_1_4.mp3", "group": "교향악 (KBS교향악단)", "name": "애국가 제창 (1~4절)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010860&fileSn=0", "file": "official_orch_10_silence.mp3", "group": "교향악 (KBS교향악단)", "name": "순국선열 및 호국영령에 대한 묵념", "defaults": { "fadeIn": 0.1, "fadeOut": 0.5 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010861&fileSn=0", "file": "official_gugak_01_salute.mp3", "group": "국악 (KBS국악관현악단)", "name": "국기에 대한 경례 (맹세문 없음)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010862&fileSn=0", "file": "official_gugak_02_salute_man.mp3", "group": "국악 (KBS국악관현악단)", "name": "국기에 대한 경례 (맹세문 성인남자)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010873&fileSn=0", "file": "official_gugak_03_salute_woman.mp3", "group": "국악 (KBS국악관현악단)", "name": "국기에 대한 경례 (맹세문 성인여자)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010877&fileSn=0", "file": "official_gugak_07_salute_anthem.mp3", "group": "국악 (KBS국악관현악단)", "name": "국기에 대한 경례 (무전주 애국가·약식)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010879&fileSn=0", "file": "official_gugak_09_anthem_1.mp3", "group": "국악 (KBS국악관현악단)", "name": "애국가 제창 (1절)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010880&fileSn=0", "file": "official_gugak_08_anthem_1_4.mp3", "group": "국악 (KBS국악관현악단)", "name": "애국가 제창 (1~4절)", "defaults": { "fadeIn": 0.1, "fadeOut": 0.3 } },
+      { "path": "/cmm/fms/FileDown.do?atchFileId=FILE_000000000010878&fileSn=0", "file": "official_gugak_10_silence.mp3", "group": "국악 (KBS국악관현악단)", "name": "순국선열 및 호국영령에 대한 묵념", "defaults": { "fadeIn": 0.1, "fadeOut": 0.5 } }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>SoundCast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="toolbar">
+      <div class="tb-group">
+        <button id="btnAdd" title="파일 추가 (⌘O)">＋ 파일 추가</button>
+        <button id="btnDup" title="선택 큐 복제 (⌘D)">⧉ 복제</button>
+        <button id="btnDel" title="선택 큐 삭제 (⌫)">✕ 삭제</button>
+        <span class="tb-sep"></span>
+        <button id="btnGroup" title="선택한 큐들을 BGM 그룹으로 묶기 (⌘G) — ⌘클릭/⇧클릭으로 여러 큐 선택 후 사용. 그룹 안에서 순서대로 무한 반복">▣ 그룹 묶기</button>
+        <button id="btnUngroup" title="그룹 해제 (⌘⇧G)">해제</button>
+        <span class="tb-sep"></span>
+        <button id="btnLibrary" title="행사 테마별 내장 음원과 행안부 공식 의전 음원">🎵 음원 보관함</button>
+      </div>
+      <div class="tb-group tb-center">
+        <button id="btnGo" class="go" title="재생/일시정지 (Enter)">GO ▶</button>
+        <button id="btnRestart" class="restart" title="처음(IN점)부터 재생 (Shift+Enter, R, 더블클릭)">⏮ 처음부터</button>
+        <button id="btnStopAll" class="stop" title="전체 정지 (Esc)">■ 전체 정지</button>
+      </div>
+      <div class="tb-group tb-right">
+        <span class="tb-label">출력</span>
+        <select id="outputDevice" title="사운드 출력 장치"></select>
+        <span class="tb-label">마스터</span>
+        <input type="range" id="masterVol" min="0" max="100" value="100" />
+        <span id="masterVolVal" class="tb-label mono">100%</span>
+      </div>
+    </header>
+
+    <main id="playlistWrap">
+      <div id="listHeader">
+        <span class="c-num">#</span>
+        <span class="c-status"></span>
+        <span class="c-name">이름 / 진행 메모</span>
+        <span class="c-range">구간 (IN–OUT)</span>
+        <span class="c-dur">길이</span>
+        <span class="c-fade">페이드</span>
+      </div>
+      <div id="playlist"></div>
+      <div id="emptyHint">
+        <p>🎵 오디오 파일을 여기로 드래그하거나</p>
+        <p><b>＋ 파일 추가</b> 버튼 (⌘O) 을 누르세요</p>
+        <p class="hint-keys">Enter: 재생/일시정지 (페이드) · Shift+Enter, R, 더블클릭: 처음부터 재생 · Esc: 전체 정지</p>
+        <p class="hint-keys">⌘클릭으로 여러 큐 선택 → ⌘G: BGM 그룹 묶기 (그룹 안에서 무한 반복)</p>
+      </div>
+    </main>
+
+    <footer id="inspector">
+      <div id="timePanel">
+        <div class="time-block">
+          <span class="time-label">현재</span>
+          <span id="timeCur" class="time-big mono">0:00.0</span>
+        </div>
+        <div class="time-block">
+          <span class="time-label">남은 시간</span>
+          <span id="timeRemain" class="time-big mono remain">0:00.0</span>
+        </div>
+      </div>
+      <div id="wavePanel">
+        <div id="waveTitle">
+          <input type="text" id="inpName" placeholder="큐 이름" />
+          <input type="text" id="inpMemo" placeholder="진행 메모 (예: 시장님 입장 시 재생)" />
+        </div>
+        <canvas id="wave"></canvas>
+        <div id="cueControls">
+          <label>IN <input type="text" id="inpIn" class="mono" placeholder="0:00" /></label>
+          <button id="btnSetIn" title="현재 재생 위치를 IN점으로">IN=현재</button>
+          <label>OUT <input type="text" id="inpOut" class="mono" placeholder="끝" /></label>
+          <button id="btnSetOut" title="현재 재생 위치를 OUT점으로">OUT=현재</button>
+          <button id="btnClearRange" title="IN/OUT 초기화">구간 초기화</button>
+          <span class="sep"></span>
+          <label>페이드 인 <input type="text" id="inpFadeIn" class="mono" /> 초</label>
+          <label>페이드 아웃 <input type="text" id="inpFadeOut" class="mono" /> 초</label>
+          <span class="sep"></span>
+          <button id="btnLoop" class="loop-toggle">🔁 반복 OFF</button>
+          <span class="sep"></span>
+          <label>볼륨 <input type="range" id="cueVol" min="0" max="100" value="100" /></label>
+          <span id="cueVolVal" class="mono">100%</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="libraryOverlay" class="hidden">
+    <div id="libraryPanel">
+      <div id="libraryHeader">
+        <h2>🎵 음원 보관함</h2>
+        <span class="lib-hint">누르면 플레이리스트에 추가됩니다 (페이드·반복 기본값 자동 설정)</span>
+        <button id="btnLibClose" title="닫기 (Esc)">✕ 닫기</button>
+      </div>
+      <div id="libraryBody"></div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
