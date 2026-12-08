@@ -361,7 +361,7 @@ body.drop-active #playlistWrap { outline: 2px dashed var(--accent); outline-offs
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 6px;
-  padding: 8px 10px;
+  padding: 12px 14px;
   margin: 6px 0 8px;
 }
 .lib-cat {
@@ -374,7 +374,7 @@ body.drop-active #playlistWrap { outline: 2px dashed var(--accent); outline-offs
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 6px 8px;
+  padding: 8px 12px;
   border-radius: 6px;
 }
 .lib-item:hover { background: #22252c; }
