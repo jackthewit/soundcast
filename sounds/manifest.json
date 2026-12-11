@@ -17,7 +17,11 @@
     { "file": "closing_farewell.mp3", "category": "폐회·마무리", "name": "감동 마무리", "memo": "행사 마무리·단체사진", "defaults": { "fadeIn": 0.5, "fadeOut": 1.5 } },
     { "file": "fashion_runway_house.mp3", "category": "패션쇼", "name": "런웨이 딥하우스 (122bpm)", "memo": "워킹 — 세련·몽환", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
     { "file": "fashion_runway_techno.mp3", "category": "패션쇼", "name": "런웨이 테크노 (128bpm)", "memo": "워킹 — 강렬·미래적", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
-    { "file": "fashion_runway_glam.mp3", "category": "패션쇼", "name": "런웨이 글램 피날레 (120bpm)", "memo": "피날레 워킹 — 화려", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } }
+    { "file": "fashion_runway_glam.mp3", "category": "패션쇼", "name": "런웨이 글램 피날레 (120bpm)", "memo": "피날레 워킹 — 화려", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "fashion_runway_bigroom.mp3", "category": "패션쇼", "name": "런웨이 빅룸 EDM (130bpm)", "memo": "워킹 — 폭발적 드롭·축제 에너지", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "fashion_runway_basshouse.mp3", "category": "패션쇼", "name": "런웨이 베이스 하우스 (126bpm)", "memo": "워킹 — 공격적 베이스·클럽 에너지", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "fashion_runway_trap.mp3", "category": "패션쇼", "name": "런웨이 트랩 (140bpm)", "memo": "워킹 — 묵직한 808·스웨그", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "fashion_runway_disco.mp3", "category": "패션쇼", "name": "런웨이 펑키 디스코 (125bpm)", "memo": "워킹·피날레 — 신나는 파티 분위기", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } }
   ],
   "official": {
     "source": "행정안전부 국가상징(국민의례) 누리집",
