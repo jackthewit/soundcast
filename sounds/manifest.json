@@ -22,6 +22,7 @@
     { "file": "fashion_runway_basshouse.mp3", "category": "패션쇼", "name": "런웨이 베이스 하우스 (126bpm)", "memo": "워킹 — 공격적 베이스·클럽 에너지", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
     { "file": "fashion_runway_trap.mp3", "category": "패션쇼", "name": "런웨이 트랩 (140bpm)", "memo": "워킹 — 묵직한 808·스웨그", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
     { "file": "fashion_runway_disco.mp3", "category": "패션쇼", "name": "런웨이 펑키 디스코 (125bpm)", "memo": "워킹·피날레 — 신나는 파티 분위기", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "kpop_winter_fanfare_carol.mp3", "category": "겨울·시즌", "name": "캐롤 팡파레 (연주곡)", "memo": "시작부터 격양 — 등장·발표·하이라이트", "defaults": { "fadeIn": 0.1, "fadeOut": 0.5 } },
     { "file": "kpop_winter_dance.mp3", "category": "겨울·시즌", "name": "윈터 홀리데이 댄스 (K-POP)", "memo": "신나는 겨울 팝 — 슬레이벨·여성 보컬", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
     { "file": "kpop_winter_edm.mp3", "category": "겨울·시즌", "name": "스노우 퀸 댄스팝 (K-POP)", "memo": "파워풀 EDM — 걸그룹 보컬·화려", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
     { "file": "kpop_winter_carol.mp3", "category": "겨울·시즌", "name": "첫눈 캐롤 듀엣 (K-POP)", "memo": "따뜻한 캐롤풍 — 남녀 듀엣·징글벨", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },

@@ -1,6 +1,6 @@
 {
   "name": "soundcast",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "무대용 사운드 큐 플레이어 — 페이드 인/아웃 기반 음향 재생",
   "author": "yujaegyun",
   "main": "main.js",
