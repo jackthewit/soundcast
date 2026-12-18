@@ -38,7 +38,17 @@
     { "file": "kpop_party_tropical.mp3", "category": "K-POP", "name": "트로피컬 하우스 (K-POP)", "memo": "여름 해변 느낌·산뜻 (102bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
     { "file": "kpop_party_bandpop.mp3", "category": "K-POP", "name": "밴드팝 앤섬 (K-POP)", "memo": "록 기타·떼창 코러스 (130bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
     { "file": "kpop_party_rnb.mp3", "category": "K-POP", "name": "미드템포 R&B (K-POP)", "memo": "부드러운 그루브·라운지 무드 (90bpm)", "defaults": { "fadeIn": 0.5, "fadeOut": 1.0 } },
-    { "file": "kpop_party_festival.mp3", "category": "K-POP", "name": "페스티벌 EDM 앤섬 (K-POP)", "memo": "폭발적 드롭·챈트 후렴 (128bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } }
+    { "file": "kpop_party_festival.mp3", "category": "K-POP", "name": "페스티벌 EDM 앤섬 (K-POP)", "memo": "폭발적 드롭·챈트 후렴 (128bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "carol_diva_uptempo.mp3", "category": "캐롤 디바", "name": "징글벨 업템포 디바 (캐롤)", "memo": "종소리 인트로·휘슬 고음 — 90년대 디바 팝", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "carol_diva_anthem.mp3", "category": "캐롤 디바", "name": "피날레 캐롤 앤섬 (캐롤)", "memo": "성가대·전조·폭죽 에너지 — 피날레용", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "carol_diva_dancepop.mp3", "category": "캐롤 디바", "name": "댄스팝 캐롤 (캐롤)", "memo": "신나는 파티 비트·성가대 후렴 (124bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "carol_diva_gospel.mp3", "category": "캐롤 디바", "name": "가스펠 캐롤 (캐롤)", "memo": "성가대 주고받기·박수 — 환희", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "carol_diva_swing.mp3", "category": "캐롤 디바", "name": "빅밴드 스윙 캐롤 (캐롤)", "memo": "브라스·재즈 디바 — 화려한 파티 (140bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "carol_diva_motown.mp3", "category": "캐롤 디바", "name": "모타운 캐롤 (캐롤)", "memo": "60년대 솔·탬버린 — 빈티지", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "carol_diva_groove.mp3", "category": "캐롤 디바", "name": "팝솔 그루브 캐롤 (캐롤)", "memo": "미드템포·포근한 흥 (100bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "carol_diva_doowop.mp3", "category": "캐롤 디바", "name": "두왑 캐롤 (캐롤)", "memo": "50년대 감성·핑거스냅 — 몽글몽글", "defaults": { "fadeIn": 0.5, "fadeOut": 1.0 } },
+    { "file": "carol_diva_rnb.mp3", "category": "캐롤 디바", "name": "R&B 슬로우잼 캐롤 (캐롤)", "memo": "포근한 벽난로 무드 — 잔잔", "defaults": { "fadeIn": 0.5, "fadeOut": 1.0 } },
+    { "file": "carol_diva_ballad.mp3", "category": "캐롤 디바", "name": "파워 발라드 캐롤 (캐롤)", "memo": "벨팅 클라이맥스·전조 — 감동", "defaults": { "fadeIn": 0.5, "fadeOut": 1.5 } }
   ],
   "official": {
     "source": "행정안전부 국가상징(국민의례) 누리집",
