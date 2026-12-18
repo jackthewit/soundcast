@@ -28,7 +28,17 @@
     { "file": "kpop_winter_carol.mp3", "category": "겨울·시즌", "name": "첫눈 캐롤 듀엣 (K-POP)", "memo": "따뜻한 캐롤풍 — 남녀 듀엣·징글벨", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
     { "file": "kpop_winter_romance.mp3", "category": "겨울·시즌", "name": "눈길 산책 로맨스 (K-POP)", "memo": "미드템포 — 남성 보컬·몽글몽글", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
     { "file": "kpop_winter_cafe.mp3", "category": "겨울·시즌", "name": "겨울 카페 어쿠스틱 (K-POP)", "memo": "잔잔한 배경 — 어쿠스틱·남성 보컬", "defaults": { "fadeIn": 0.5, "fadeOut": 1.0 } },
-    { "file": "kpop_winter_ballad.mp3", "category": "겨울·시즌", "name": "겨울밤 발라드 (K-POP)", "memo": "서정적 — 여성 보컬·감동 클라이맥스", "defaults": { "fadeIn": 0.5, "fadeOut": 1.5 } }
+    { "file": "kpop_winter_ballad.mp3", "category": "겨울·시즌", "name": "겨울밤 발라드 (K-POP)", "memo": "서정적 — 여성 보컬·감동 클라이맥스", "defaults": { "fadeIn": 0.5, "fadeOut": 1.5 } },
+    { "file": "kpop_party_highteen.mp3", "category": "K-POP", "name": "하이틴 댄스팝 (K-POP)", "memo": "밝고 통통 — 걸그룹 보컬 (120bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "kpop_party_boygroup.mp3", "category": "K-POP", "name": "보이그룹 파워 댄스 (K-POP)", "memo": "강렬 EDM·랩 — 무대 에너지 (128bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "kpop_party_citypop.mp3", "category": "K-POP", "name": "레트로 시티팝 (K-POP)", "memo": "80년대 신스·네온 감성 (105bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "kpop_party_synthpop.mp3", "category": "K-POP", "name": "청량 신스팝 (K-POP)", "memo": "시원하고 산뜻 — 남성 보컬 (124bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "kpop_party_hiphop.mp3", "category": "K-POP", "name": "걸크러시 힙합 (K-POP)", "memo": "묵직한 808·당당한 무드 (95bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "kpop_party_funk.mp3", "category": "K-POP", "name": "펑키 그루브 (K-POP)", "memo": "디스코 펑크·파티 분위기 (115bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "kpop_party_tropical.mp3", "category": "K-POP", "name": "트로피컬 하우스 (K-POP)", "memo": "여름 해변 느낌·산뜻 (102bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "kpop_party_bandpop.mp3", "category": "K-POP", "name": "밴드팝 앤섬 (K-POP)", "memo": "록 기타·떼창 코러스 (130bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } },
+    { "file": "kpop_party_rnb.mp3", "category": "K-POP", "name": "미드템포 R&B (K-POP)", "memo": "부드러운 그루브·라운지 무드 (90bpm)", "defaults": { "fadeIn": 0.5, "fadeOut": 1.0 } },
+    { "file": "kpop_party_festival.mp3", "category": "K-POP", "name": "페스티벌 EDM 앤섬 (K-POP)", "memo": "폭발적 드롭·챈트 후렴 (128bpm)", "defaults": { "fadeIn": 0.3, "fadeOut": 1.0 } }
   ],
   "official": {
     "source": "행정안전부 국가상징(국민의례) 누리집",
